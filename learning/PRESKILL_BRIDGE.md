@@ -27,7 +27,7 @@ Thus this specific outcome has probability $`s^2c^2`$, independently of the stor
 For the trivial syndrome the pair consists of no flips and all three flips. The corrected amplitudes are $`c^3`$ and $`-is^3`$, giving
 
 ```math
-K_0=c^3 I-is^3X_L,qquad
+K_0=c^3 I-is^3X_L,\qquad{}
 a_0(u)=-\arctan(\tan^3u).
 ```
 
