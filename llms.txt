@@ -1,0 +1,19 @@
+# Quantum Syndrome Feedback
+
+> An odd repetition memory under fixed coherent bit rotations can use earlier syndromes to choose physical boundary Pauli signs. A single uncalibrated controller attains all-trial entanglement infidelity of order min(T u^(d+1), u^2). Open-loop signs have order min(T u^(d+1), 1) under the same round model. Here u is the physical rotation magnitude, d is the fixed odd repetition length, and T is the storage duration in rounds.
+
+## Research
+
+- [Overview](README.md): operational question, main bounds, and scope.
+- [Science guide](science/README.md): causal mechanism, proof routes, and resource accounting.
+- [Model](science/model.md): encoded instrument, syndrome law, allowed controls, and metric.
+- [Control](science/control.md): syndrome-only magnitude estimator and the anytime drift proof.
+- [Bounds](science/bounds.md): sharp horizon scales, open-loop comparison, and terminal Pauli.
+- [Noisy records](science/noisy-records.md): flagged loss to the controller, an independently hidden sign, and the Markov sign-refresh law.
+- [Related work](references/RELATED_WORK.md): sources and model differences.
+
+## Learning and verification
+
+- [Educational bridge](learning/PRESKILL_BRIDGE.md): exact anchor sections and translation to the research model.
+- [Milestones](learning/MILESTONES.md): self-directed study from the repetition code to the two time-dependent limits.
+- [Verification](verification/README.md): finite checks, commands, and coverage.

@@ -1,0 +1,15 @@
+# Related work
+
+## Repeated coherent error correction
+
+Greenbaum and Dutton analyze logical noise from coherent overrotation in a repetition memory, including the crossover between short runs and coherent accumulation over repeated cycles. Huang, Doherty and Flammia derive the syndrome-conditioned rotations and the corresponding one-round logical channel. Iverson and Preskill give the odd repetition-code instrument and use it to analyze logical coherence and repeated correction. The present work starts from this exact instrument. Its additional operation is to use each syndrome's phase contribution to choose the sign of a future indivisible noise round, with a quantitative comparison against all open-loop sign schedules. [Greenbaum and Dutton](https://arxiv.org/abs/1612.03908) · [Huang, Doherty and Flammia](https://arxiv.org/abs/1805.08227) · [Iverson and Preskill, §3](https://arxiv.org/abs/1912.04319)
+
+## Pauli randomization and short echoes
+
+Beale and Wallman use randomized compiling to tailor logical errors to Pauli noise. Witzel, Ganti and Metodi analyze how passive Pauli frames and a random codespace walk can turn quadratic coherent accumulation into linear growth. The open-loop comparison here captures the remaining variance accumulation and allows final record-dependent Pauli readout. Huang et al. experimentally observe conditional logical rotations in the Steane code and a two-round cancellation on repeated trivial syndromes. The present bounds use every syndrome branch, preserve the size of the Pauli control repertoire, and apply uniformly in storage duration under the fixed-error model. [Beale and Wallman](https://arxiv.org/abs/2306.13752) · [Witzel, Ganti and Metodi, §IV.2](https://arxiv.org/abs/2602.21076) · [Huang et al.](https://arxiv.org/abs/2608.20676)
+
+## Calibration and logical control
+
+Magann et al. use rapid feedback to tune physical control parameters and track their drift. The controller here learns a magnitude passively from its ordinary code checks and applies discrete Pauli signs to the future rounds. Recovering the signed physical angle is unnecessary because a fixed hidden sign reflects every realized phase and leaves the infidelity invariant. The sign-refresh theorem quantifies how the result changes when this global symmetry gives way to random reversals over time. [Magann et al.](https://arxiv.org/abs/2512.07815)
+
+The related one-shot coverage question concerns a known magnitude, a hidden sign, and the choice of parity checks available before arbitrary terminal recovery. The feedback question fixes full checks and restricts recovery to Pauli operations over many rounds. A separate syndrome-calibration result asks how to identify physical drift signs with trusted signed local biases. The storage controller here can leave the sign unidentified. [Quantum Syndrome Covering Radius](https://github.com/GoGoKo699/Quantum-Syndrome-Covering-Radius/blob/9b3dc719087ca89076e356434366f36706ec54a7/science/model.md) · [Coherent Syndrome Calibration](https://github.com/GoGoKo699/Coherent-Syndrome-Calibration/blob/851fa857d6655d0f87fa5383bca511705d231ec6/science/address_theorem.md)
