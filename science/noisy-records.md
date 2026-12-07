@@ -18,8 +18,9 @@ The physical recovery uses the full syndrome. Independently each round, a flag r
 ```math
 \Theta_d\!\left(\min\!\left(1,
 \zeta T u^{d+1}+\min(Tu^{d+1},u^2)\right)\right).
-\tag{1}
 ```
+
+**(1)**
 
 For known magnitude, the constants are uniform in $`\zeta\in[0,1]`$. A single anytime controller with unknown magnitude attains the same order uniformly for $`r\ge r_*>0`$, with constants depending on $`d,r_*`$. The controller need only have a fixed sufficiently small upper bound on $`u`$. It does not need the actual receipt rate or the physical sign of $`\theta`$.
 
@@ -31,8 +32,9 @@ Let $`z_2=\mathbb E e^{2iA_t}`$ and $`a_{\rm e}(u)=\tfrac12\arg z_2`$, using the
 |z_2|^M e^{2i\Phi_T},\qquad
 \Phi_T=\sum_{t\le T}s_tb_t(u),\qquad
 b_t(u)=\begin{cases}a_{W_t}(u)&\text{if received},\\a_{\rm e}(u)&\text{if erased}.\end{cases}
-\tag{2}
 ```
+
+**(2)**
 
 For negative physical angle, the multiplier is conjugated. The branch risk with the identity terminal Pauli is $`(1-|z_2|^M)/2+|z_2|^M\sin^2\Phi_T`$. A terminal $`X_L`$ replaces the sine square with a cosine square, while either other nonidentity Pauli has no overlap with the span of $`I,X_L`$. Hence every policy incurs at least
 
@@ -50,8 +52,9 @@ The erased angle satisfies
 ```math
 a_{\rm e}(v)=\mu(v)+O_d(v^{d+2}),\qquad
 |a_{\rm e}'(v)|=O_d(v^{d-1}).
-\tag{3}
 ```
+
+**(3)**
 
 Indeed, the imaginary part of $`z_2`$ is $`2\mu+O(\mathbb E|A|^3)`$, and the real part is $`1+O(\mathbb E A^2)`$. The increment laws are analytic near zero, and the leading cubic correction has order $`v^{d+2}`$. Thus the effective increments $`b_t(u)`$ have absolute value at most $`u`$ for small $`u`$, positive mean of order $`u^d`$, absolute first moment $`O_d(u^d)`$, and second moment $`O_d(u^{d+1})`$. These bounds hold uniformly in $`r`$.
 
@@ -70,8 +73,9 @@ This ratio is bounded above and below by positive constants by the mean estimate
 ```math
 C_d\frac{|\widehat u_t-u|}{u}
 \left(\sum_{w=0}^m u^{d-2w}|R_w(t)|+u^d|R_{\rm e}(t)|\right).
-\tag{4}
 ```
+
+**(4)**
 
 The received-category probabilities satisfy $`P_w\le p_w(u)`$, and $`P_{\rm e}\le1`$. Bernstein concentration for the signed martingale counts bounds the weighted sum in (4), divided by $`u`$, by $`C_d(\sqrt{tu^{d-1}x}+x)`$ except with probability $`C_de^{-x}`$ for $`x\ge1`$. On the relative-accuracy event the relative-error factor is at most $`C_{d,r_*}\min(1,\sqrt{x/(tu^2)})`$ at the same tail scale. Their product is $`O_{d,r_*}(x)`$, since $`d\ge3`$. Therefore on relatively accurate steps a sign error can occur only inside a radius with exponential tails on scale $`u`$. The inaccurate steps have probability $`O_{d,r_*}(e^{-ctu^2})`$. The same drift argument applies to the effective phase, with its exponential-growth estimate depending only on $`\mathbb E|b_t(u)|=O_d(u^d)`$. This proves $`\sup_t\mathbb E\Phi_t^2=O_{d,r_*}(u^2)`$. The short-time second moment bound still applies. Adding the coherence loss in (2) proves (1).
 
@@ -81,8 +85,9 @@ Now deliver every syndrome and let the physical angle in round $`t`$ be $`B_tu`$
 
 ```math
 \Theta_d\!\left(\min\{1,\ Tu^{d+1},\ u^2(1+\eta T)\}\right).
-\tag{5}
 ```
+
+**(5)**
 
 The constants are uniform in $`\eta`$. The same controller attains the upper bound without learning $`u`$, $`\eta`$, or the horizon. The result counts the effect of hidden changes in the physical sign, with ideal correction and complete delivery of the syndrome.
 
@@ -109,8 +114,9 @@ The two coupled tails share lighter draws and signs before the selected position
 ```math
 \mathbb E[|\cos(2D_b)|\mid\text{prior history, partition}]
 \le 1-c u^{d+1}\min(L,h).
-\tag{6}
 ```
+
+**(6)**
 
 Because the factors are nonnegative, backward conditioning over blocks bounds their product by $`\exp[-c u^{d+1}\sum_b\min(L_b,h)]`$ after averaging the syndrome record.
 
@@ -118,8 +124,9 @@ The block analysis also covers any random partition independent of the syndrome 
 
 ```math
 \Theta_d\!\left(\mathbb E\min\!\left(1,\ \sum_b\min(L_bu^{d+1},u^2)\right)\right).
-\tag{7}
 ```
+
+**(7)**
 
 The converse follows from (6) and $`1-e^{-x}\asymp\min(1,x)`$. For the upper bound, the virtual controller's conditional second moment is at most $`C_d\sum_b\min(L_bu^{d+1},u^2)`$. Its infidelity is at most one for each partition. The policy needs no law for the partition.
 
@@ -132,7 +139,7 @@ Every partition has $`\sum_b\min(L_b,h)\ge\min(T,h)`$, giving the fixed-sign con
 \le [1-p(1-e^{-c u^{d+1}h})]^{\lfloor T/(3h)\rfloor}.
 ```
 
-When $`T\ge3h`$, this gives $`\Omega_d(\min\{1,T\min(u^{d+1},\eta u^2)\})`$. Combine this with the fixed-sign contribution to obtain (5). For $`T<3h`$, the fixed-sign contribution already proves (5).
+When $`T\ge3h`$, this gives $`\Omega_d(\min\{1,T\min(u^{d+1},\eta u^2)\})`$. Combine this with the fixed-sign contribution to obtain (5). For $`T\lt 3h`$, the fixed-sign contribution already proves (5).
 
 ### Independent fair signs
 
