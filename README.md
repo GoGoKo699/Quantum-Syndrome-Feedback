@@ -25,6 +25,20 @@ Two variations test what the feedback needs. With **flagged record loss**, the r
 
 A fixed hidden sign admits the feedback plateau. Independently drawn signs recover the open-loop error order. The crossover is at a mean refresh time of order $`u^{-(d-1)}`$. The same argument gives the optimal risk for arbitrary independent refresh partitions with fair block signs. The [proof and observation models](science/noisy-records.md) specify what the decoder and controller receive in each case.
 
+## Five qubits with partial syndrome readout
+
+Two adjacent checks and two disjoint checks leave different coherent gauge states. With the canonical recovery, revealing a gauge bit restores access to the individual phase increments, but the leading disjoint mean still cancels. A tilted real gauge measurement restores an inward drift with one extra bit. That fixed receiver has optimal Pauli-feedback infidelity $`\Theta(\min\{Tu^6,u^2\})`$.
+
+Joint recovery can do better when the magnitude is known. It separates a residual logical rotation from a gauge state that depends only on the hidden sign. A one-bit test in the zero check sector can identify the sign without a separate probe or a logical bypass. The final data-dependent rotation then corrects the tracked angle on every trial that identified the sign.
+
+| Prescribed checks | Optimal all-trial infidelity with the stated recovery |
+| --- | --- |
+| Two adjacent checks and one gauge bit | $`\min\{Tu^8,u^6\}`$ times $`e^{-\Theta(Tu^2)}`$ |
+| Two disjoint checks and one gauge bit | $`\min\{Tu^6,u^4\}`$ times $`e^{-\Theta(Tu^2)}`$ |
+| Four full-record checks | $`\Theta(\min\{Tu^6,u^2\})`$ |
+
+The exponential comparisons denote bounds with constant factors and possibly different constants in the exponents. The partial-check result assumes a fixed fair hidden sign, known small magnitude, re-encoding each round, and one logical qubit as the only quantum memory between rounds. See the [joint result and converse](science/partial-check-feedback.md) and the complementary one-round analysis in [Quantum Syndrome Covering Radius](https://github.com/GoGoKo699/Quantum-Syndrome-Covering-Radius).
+
 ## Read and reproduce
 
 | Question | Start here |
@@ -33,14 +47,16 @@ A fixed hidden sign admits the feedback plateau. Independently drawn signs recov
 | How does the controller learn and stabilize the phase? | [Feedback algorithm and proof](science/control.md) |
 | Why are the feedback and open-loop orders optimal? | [Matching bounds](science/bounds.md) |
 | What happens when records are missing or the hidden sign refreshes? | [Imperfect records and sign refresh](science/noisy-records.md) |
+| What changes when only two parity checks are read? | [Partial-check feedback](science/partial-check-feedback.md) |
 | Which ingredients come from prior work? | [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib) |
 
-The [science guide](science/README.md) connects the proof steps and states the resource assumptions. The [Preskill bridge](learning/PRESKILL_BRIDGE.md) starts from standard quantum error correction and builds to the feedback model. The [30 milestones](learning/MILESTONES.md) give a self-directed study route. For a task-specific route, see the [LLM guide](llms.txt).
+The [science guide](science/README.md) connects the proof steps and states the resource assumptions. The [Watrous bridge](learning/WATROUS_BRIDGE.md) connects channels, measurement, and discrimination to the feedback model. The [Preskill worked example](learning/PRESKILL_BRIDGE.md) covers the repetition-code background. The [30 milestones](learning/MILESTONES.md) give a self-directed study route. For a task-specific route, see the [LLM guide](llms.txt).
 
-Run the [finite checks](verification/README.md) with Python 3 from the repository root.
+Run the [finite checks](verification/README.md) from the repository root. The partial-check verifier requires `mpmath`.
 
 ```sh
 python3 verification/check.py
+python3 verification/check_partial_feedback.py
 ```
 
 The small-angle constants depend on the fixed repetition length. The model charges every storage round and assumes ideal Pauli recovery and boundary pulses. The sign-refresh and record-erasure results have separate noise and observation assumptions.

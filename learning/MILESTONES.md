@@ -1,6 +1,6 @@
 # Learning milestones
 
-The first 12 milestones build the background from physical parity checks to an all-trial memory score. The remaining 18 follow the conditional phase through the controller, its converse and its limits. Start with the [Preskill bridge](PRESKILL_BRIDGE.md) for notation and a worked three-qubit round. The [science guide](../science/README.md) gives a direct route through the proofs.
+The first 12 milestones build the background from physical parity checks to an all-trial memory score. The remaining 18 follow the conditional phase through the controller, its converse and its limits. Start with the [Watrous bridge](WATROUS_BRIDGE.md) for channel and measurement notation. The [Preskill worked example](PRESKILL_BRIDGE.md) develops a complete three-qubit round. The [science guide](../science/README.md) gives a direct route through the proofs.
 
 ## Background
 
@@ -180,8 +180,8 @@ The first 12 milestones build the background from physical parity checks to an a
 - **Dependencies.** M19, M24, M28.
 - **Connection.** The relevant comparison is between the sign refresh time and the time needed for feedback to reach its small-angle ceiling. [Imperfect records and fluctuating signs](../science/noisy-records.md)
 
-### M30. Which changes require a new theorem?
+### M30. What changes when only two checks are measured?
 
-- **Target.** List the remaining assumptions on extraction, physical recovery, allowable boundary gates and noise axes. Propose one changed model and identify the proof step that would need replacement.
+- **Target.** Enumerate the five-qubit patterns under partial parity monitoring. Compare returning one gauge bit with discarding its value, and determine when a gauge measurement can certify the hidden sign.
 - **Dependencies.** M07, M10, M16, M24–M29.
-- **Connection.** This identifies which mechanisms carry over when the syndrome itself is faulty or the logical rotations fail to commute. [Science guide](../science/README.md) · [Model](../science/model.md) · [Imperfect records and fluctuating signs](../science/noisy-records.md)
+- **Connection.** Factor the two hidden-sign branch maps by their cross Gram, and explain why a gauge bit can identify the sign while the full record supplies no sign program. [Partial-check feedback](../science/partial-check-feedback.md) · [Watrous bridge](WATROUS_BRIDGE.md)

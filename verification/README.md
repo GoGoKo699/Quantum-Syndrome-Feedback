@@ -1,13 +1,14 @@
 # Reproduce the finite checks
 
-Run from the repository root with Python 3.10 or newer. The verifier uses only the standard library.
+Run from the repository root with Python 3.10 or newer. The full-record verifier uses only the standard library. Install `mpmath` for the partial-check verifier with `python -m pip install mpmath`.
 
 ```sh
 python verification/check.py
 python verification/check.py --extended
+python verification/check_partial_feedback.py
 ```
 
-The first command gives a quick, seeded run. The second uses two smaller angles and more rounds for the three-site simulation. Both commands run the same finite checks before simulating.
+The first command gives a quick, seeded run. The second uses two smaller angles and more rounds for the three-site simulation. Both commands run the same finite checks before simulating. The third runs the deterministic [five-qubit partial-readout checks](check_partial_feedback.py) for the joint result.
 
 - Build the two logical Kraus columns from the physical tensor product, adjacent parity checks, and minimum-weight recovery. Check all syndrome branches at distances 3, 5, and 7 with signed angles and several physical Pauli frames, including at zero angle.
 - Enumerate short open-loop paths and compare the fourth characteristic moment and the best terminal Pauli score with the predicted formula and bound. Solve the finite causal decision tree with dynamic programming and enumerate the trajectories of the unknown-magnitude policy.
