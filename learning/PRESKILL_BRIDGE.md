@@ -1,6 +1,6 @@
 # From Preskill’s error-correction notes to syndrome feedback
 
-The educational anchor is John Preskill, *Quantum Computation*, Chapter 7, “Quantum Error Correction,” in the [author-hosted Caltech lecture notes](https://www.preskill.caltech.edu/ph229/notes/chap7.pdf). The [course page](https://www.preskill.caltech.edu/ph229/) gives the chapter's place in the sequence. Use the following sections alongside the [milestones](MILESTONES.md).
+For repetition-code background, start with John Preskill, *Quantum Computation*, Chapter 7, “Quantum Error Correction,” in the [author-hosted Caltech lecture notes](https://www.preskill.caltech.edu/ph229/notes/chap7.pdf). The [course page](https://www.preskill.caltech.edu/ph229/) gives the chapter's place in the sequence. Use the following sections alongside the [milestones](MILESTONES.md).
 
 | Read in Chapter 7 | Use it here |
 | --- | --- |

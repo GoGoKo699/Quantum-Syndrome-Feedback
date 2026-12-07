@@ -10,10 +10,12 @@
 - [Control](science/control.md): syndrome-only magnitude estimator and the anytime drift proof.
 - [Bounds](science/bounds.md): sharp horizon scales, open-loop comparison, and terminal Pauli.
 - [Noisy records](science/noisy-records.md): flagged loss to the controller, an independently hidden sign, and the Markov sign-refresh law.
+- [Partial-check feedback](science/partial-check-feedback.md): five-qubit adjacent and disjoint checks, hidden gauge contraction, drift, charged sign discrimination, and all-horizon bounds.
 - [Related work](references/RELATED_WORK.md): sources and model differences.
 
 ## Learning and verification
 
-- [Educational bridge](learning/PRESKILL_BRIDGE.md): exact anchor sections and translation to the research model.
+- [Watrous bridge](learning/WATROUS_BRIDGE.md): channels, measurements, fidelity, and the gauge sign test.
+- [Preskill worked example](learning/PRESKILL_BRIDGE.md): repetition-code notation and a complete three-qubit correction.
 - [Milestones](learning/MILESTONES.md): self-directed study from the repetition code to the two time-dependent limits.
 - [Verification](verification/README.md): finite checks, commands, and coverage.
