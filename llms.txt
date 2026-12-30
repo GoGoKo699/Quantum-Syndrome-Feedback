@@ -19,3 +19,6 @@
 - [Preskill worked example](learning/PRESKILL_BRIDGE.md): repetition-code notation and a complete three-qubit correction.
 - [Milestones](learning/MILESTONES.md): self-directed study from the repetition code to the two time-dependent limits.
 - [Verification](verification/README.md): finite checks, commands, and coverage.
+
+
+**[How late can reports arrive?](science/report-delay.md)** — With known angle magnitude u, a delay of order u^(1−d) still permits the long-time u² error floor. Longer delays expose the memory to a terminal interval of uncorrected fluctuations.

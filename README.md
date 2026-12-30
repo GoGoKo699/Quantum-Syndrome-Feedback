@@ -11,6 +11,9 @@ Fix an odd repetition length $`d\geq3`$, a small physical rotation magnitude $`u
 
 One feedback rule attains the first bound at every deterministic horizon, without a calibration probe or a supplied angle. The open-loop converse permits randomized schedules and a syndrome-dependent final Pauli. Both strategies use the same code, syndrome extraction, and boundary controls. The separation comes from when the controller uses the syndrome.
 
+
+**[How late can reports arrive?](science/report-delay.md)** — With known angle magnitude u, a delay of order u^(1−d) still permits the long-time u² error floor. Longer delays expose the memory to a terminal interval of uncorrected fluctuations.
+
 ## How the controller works
 
 Each ideal syndrome identifies a pair of complementary physical bit-flip patterns. After recovery, that branch leaves a logical rotation whose angle depends on the lighter pattern's weight. The controller estimates the physical magnitude from the frequency of nontrivial syndromes, reconstructs the signed sum of logical angles from weight counts, and chooses the next boundary Pauli to oppose that sum. A rare syndrome can move the phase by order $`u`$. Feedback stabilizes those fluctuations at order $`u^2`$ infidelity. With open-loop control the fluctuations continue to accumulate.

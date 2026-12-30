@@ -185,3 +185,6 @@ The first 12 milestones build the background from physical parity checks to an a
 - **Target.** Enumerate the five-qubit patterns under partial parity monitoring. Compare returning one gauge bit with discarding its value, and determine when a gauge measurement can certify the hidden sign.
 - **Dependencies.** M07, M10, M16, M24–M29.
 - **Connection.** Factor the two hidden-sign branch maps by their cross Gram, and explain why a gauge bit can identify the sign while the full record supplies no sign program. [Partial-check feedback](../science/partial-check-feedback.md) · [Watrous bridge](WATROUS_BRIDGE.md)
+
+
+**Apply the final milestone.** Compare a delayed report that eventually arrives with a missing report that never does. [Check the argument](../science/report-delay.md).
