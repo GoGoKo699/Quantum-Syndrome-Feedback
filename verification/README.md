@@ -17,3 +17,6 @@ The first command gives a quick, seeded run. The second uses two smaller angles 
 - Simulate the three-site feedback policy from raw syndrome weights and report mean infidelity and its Monte Carlo standard error at a short and a long horizon. The balanced open-loop comparison is analytic and does not use terminal Pauli correction. The separate path enumeration checks the stronger open-loop baseline with terminal Pauli correction.
 
 The finite sums use floating-point arithmetic with absolute tolerances. The simulations illustrate the theory. The bounds for arbitrary horizons follow from the proofs in [science guide](../science/README.md).
+
+
+Run [the how late can reports arrive? check](../verification/check_report_delay.py) with `python3 -B verification/check_report_delay.py` from the root. The example tests the formulas in [the derivation](../science/report-delay.md).

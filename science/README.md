@@ -20,3 +20,6 @@ All exponents hold at fixed odd repetition length with sufficiently small rotati
 ## Source and computation
 
 The [related-work account](../references/RELATED_WORK.md) identifies the prior one-round instrument, open-loop noise methods, and the contribution of causal boundary control. The [finite checks](../verification/README.md) compare the exact reduction with small physical codes and exercise the performance formulas. The [Watrous bridge](../learning/WATROUS_BRIDGE.md) covers channels, instruments, and discrimination. The [Preskill worked example](../learning/PRESKILL_BRIDGE.md) develops the repetition-code interface.
+
+
+**[How late can reports arrive?](../science/report-delay.md)** — With known angle magnitude u, a delay of order u^(1−d) still permits the long-time u² error floor. Longer delays expose the memory to a terminal interval of uncorrected fluctuations.
